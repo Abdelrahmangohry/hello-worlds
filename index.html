@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello, World(s)! — Solar System Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="starfield" id="starfield"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="badge">V1.0</span>
+      <h1>Hello, World(s)! — Solar System Explorer</h1>
+    </div>
+    <p class="subtitle">Select a planet below to travel across our solar system</p>
+  </header>
+
+  <main class="cockpit">
+    <aside class="nav-console" aria-label="Planet Navigation">
+      <h2 class="panel-title">Navigation Console</h2>
+      <div class="planet-buttons" id="planet-buttons"></div>
+    </aside>
+
+    <section class="viewport" aria-live="polite">
+      <div class="orbit-grid"></div>
+      <div class="planet-stage">
+        <div class="planet-visual" id="planet-visual">
+          <div class="planet-ring" id="planet-ring"></div>
+        </div>
+      </div>
+      <div class="greeting-box">
+        <h2 id="planet-greeting">Hello, Earth!</h2>
+        <p id="planet-tagline">Our vibrant blue home world</p>
+      </div>
+    </section>
+
+    <aside class="telemetry-panel">
+      <h2 class="panel-title">Telemetry Data</h2>
+      <p class="planet-description" id="planet-description"></p>
+      <dl class="stats-grid" id="planet-stats"></dl>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

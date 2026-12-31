@@ -1,0 +1,5 @@
+.gcloudignore
+.git
+.gitignore
+summary_task1.md
+*.md
