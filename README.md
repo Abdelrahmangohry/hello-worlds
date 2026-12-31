@@ -1,5 +1,7 @@
 # Hello, World(s)! — Solar System Explorer
 
+[![CI](https://github.com/Abdelrahmangohry/hello-worlds/actions/workflows/ci.yml/badge.svg)](https://github.com/Abdelrahmangohry/hello-worlds/actions/workflows/ci.yml)
+
 An interactive, lightweight Solar System Explorer web application packaged with Nginx in Docker and ready for deployment on Google Cloud Run.
 
 ## Tech Stack

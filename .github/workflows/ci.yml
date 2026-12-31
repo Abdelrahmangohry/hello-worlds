@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify required static site files
+        run: |
+          test -f index.html
+          test -f styles.css
+          test -f script.js
+          test -f Dockerfile
+          test -f .gcloudignore
+
+      - name: Check JavaScript syntax
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node --check script.js
